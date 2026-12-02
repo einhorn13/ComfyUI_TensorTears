@@ -14,6 +14,14 @@ Downloaded a model as a Diffusers folder, a pile of shards, a GGUF, or an old FP
 
 Requires **ComfyUI 0.46 or newer**. An NVIDIA GPU is recommended for quantizing. No extra Python packages are needed.
 
+**ComfyUI Manager:** search for **TensorTears** and click Install. Or with [comfy-cli](https://github.com/Comfy-Org/comfy-cli):
+
+```bash
+comfy node install comfyui-tensortears
+```
+
+**Manually:**
+
 ```bash
 cd ComfyUI/custom_nodes
 git clone https://github.com/einhorn13/ComfyUI_TensorTears

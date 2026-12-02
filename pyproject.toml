@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-tensortears"
+description = "Load any model in any layout (Diffusers folders, shards, GGUF, checkpoints) and make it fit your GPU: INT8, FP8, 6-bit and 4-bit quantization or a per-layer 'Fit my GPU' mix, LoRA baking on quantized models, and plain-language diagnostics on the node."
+version = "0.1.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/einhorn13/ComfyUI_TensorTears"
+"Bug Tracker" = "https://github.com/einhorn13/ComfyUI_TensorTears/issues"
+
+[tool.comfy]
+PublisherId = "einhorn13"
+DisplayName = "TensorTears"
+Icon = ""
