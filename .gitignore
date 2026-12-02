@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.agents/
+.claude/
+
+# development only, not needed to run the nodes
+tests/
+ARCHITECTURE.md
+ComfyUI_Model_Conversion_Problems.md
